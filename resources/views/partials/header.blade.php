@@ -15,7 +15,7 @@
                     <path
                         d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
                 </svg>
-                <span>Hazratganj Main Market, Lucknow, 226001</span>
+                <span>Lucknow, UP, India</span>
             </div>
         </div>
 
@@ -23,12 +23,10 @@
         <div class="w-full lg:w-auto flex-1 overflow-hidden py-0.5">
             <marquee scrollamount="5" behavior="scroll" direction="left" onmouseover="this.stop();"
                 onmouseout="this.start();" class="text-xs font-semibold text-slate-300">
-                <span class="text-[#EC4813] font-bold"><i class="bi bi-rocket-takeoff-fill me-1"></i> Top IT Company &
-                    Custom Software Development Agency in Lucknow</span> &nbsp; | &nbsp; <i
-                    class="bi bi-laptop-fill text-[#EC4813] me-1"></i> Web Development & Laravel Solutions &nbsp; |
-                &nbsp; <i class="bi bi-phone-fill text-[#EC4813] me-1"></i> iOS & Android Mobile App Development &nbsp;
-                | &nbsp; <i class="bi bi-graph-up-arrow text-[#EC4813] me-1"></i> SEO Supremacy & Performance Digital
-                Marketing &nbsp; | &nbsp; <i class="bi bi-telephone-fill text-[#EC4813] me-1"></i> Consultation: +91
+                <span class="text-[#EC4813] font-bold"><i class="bi bi-rocket-takeoff-fill me-1"></i> Digital Daur — Your Digital Growth Partner</span> &nbsp; | &nbsp; <i
+                    class="bi bi-search text-[#EC4813] me-1"></i> SEO &amp; Local SEO Services &nbsp; |
+                &nbsp; <i class="bi bi-bullseye text-[#EC4813] me-1"></i> Google Ads &amp; Meta Ads Management &nbsp;
+                | &nbsp; <i class="bi bi-graph-up-arrow text-[#EC4813] me-1"></i> Social Media &amp; Lead Generation &nbsp; | &nbsp; <i class="bi bi-telephone-fill text-[#EC4813] me-1"></i> Consultation: +91
                 91984 83820 / +91 63942 96293
             </marquee>
         </div>
@@ -50,7 +48,7 @@
                 class="hover:text-[#EC4813] transition {{ request()->routeIs('home') ? 'text-[#EC4813]' : '' }}">Home</a>
             <a href="{{ route('home') }}#about" class="hover:text-[#EC4813] transition">About Us</a>
             <a href="{{ route('home') }}#services" class="hover:text-[#EC4813] transition">Services</a>
-            <a href="{{ route('home') }}#projects" class="hover:text-[#EC4813] transition">Projects</a>
+            {{-- <a href="{{ route('home') }}#projects" class="hover:text-[#EC4813] transition">Projects</a> --}}
             <a href="{{ route('blogs.index') }}"
                 class="hover:text-[#EC4813] transition {{ request()->routeIs('blogs.*') ? 'text-[#EC4813]' : '' }}">Blogs</a>
             <a href="{{ route('home') }}#contact" class="hover:text-[#EC4813] transition">Contact</a>
@@ -96,8 +94,8 @@
             Us</a>
         <a href="{{ route('home') }}#services"
             class="block text-slate-900 font-bold text-base hover:text-[#EC4813] border-b border-gray-100 pb-2">Services</a>
-        <a href="{{ route('home') }}#projects"
-            class="block text-slate-900 font-bold text-base hover:text-[#EC4813] border-b border-gray-100 pb-2">Projects</a>
+        {{-- <a href="{{ route('home') }}#projects"
+            class="block text-slate-900 font-bold text-base hover:text-[#EC4813] border-b border-gray-100 pb-2">Projects</a> --}}
         <a href="{{ route('blogs.index') }}"
             class="block text-slate-900 font-bold text-base hover:text-[#EC4813] border-b border-gray-100 pb-2">Blogs</a>
         <a href="{{ route('home') }}#contact"

@@ -18,7 +18,7 @@
             </div>
             <h3 class="text-2xl sm:text-3xl font-black text-white">Book Free <span class="text-[#EC4813]">Strategy Call</span></h3>
             <p class="text-gray-300 text-xs sm:text-sm leading-relaxed">
-                Connect directly with Lucknow's top digital growth experts. Enter your phone number below:
+                Connect directly with our digital marketing strategists. Enter your phone number below:
             </p>
         </div>
 
@@ -61,7 +61,7 @@
 </button>
 
 <!-- 2. Vibrating WhatsApp Floating Button -->
-<a href="https://wa.me/919198483820?text=Hello%20Digital%20Daur,%20I%20am%20interested%20in%20your%20IT%20%26%20Software%20development%20services." target="_blank" rel="noopener noreferrer" style="position: fixed; bottom: 24px; right: 24px; z-index: 99999;" class="w-14 h-14 rounded-full bg-[#25D366] text-white flex items-center justify-center shadow-2xl shadow-green-500/50 hover:bg-[#20ba57] transition duration-300 transform hover:scale-110 animate-vibrate cursor-pointer" title="Chat on WhatsApp (+91 91984 83820)">
+<a href="https://wa.me/919198483820?text=Hello%20Digital%20Daur,%20I%20am%20interested%20in%20your%20digital%20marketing%20services." target="_blank" rel="noopener noreferrer" style="position: fixed; bottom: 24px; right: 24px; z-index: 99999;" class="w-14 h-14 rounded-full bg-[#25D366] text-white flex items-center justify-center shadow-2xl shadow-green-500/50 hover:bg-[#20ba57] transition duration-300 transform hover:scale-110 animate-vibrate cursor-pointer" title="Chat on WhatsApp (+91 91984 83820)">
     <span class="absolute -top-1 -right-1 w-4 h-4 bg-red-500 rounded-full border-2 border-white animate-ping"></span>
     <span class="absolute -top-1 -right-1 w-4 h-4 bg-red-500 rounded-full border-2 border-white"></span>
     <i class="bi bi-whatsapp text-3xl text-white"></i>

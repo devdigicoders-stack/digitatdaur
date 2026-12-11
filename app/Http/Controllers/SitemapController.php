@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers;
 
+use App\Services\AgencyData;
 use Illuminate\Support\Facades\Http;
 use Illuminate\Support\Facades\Log;
 
@@ -10,39 +11,36 @@ class SitemapController extends Controller
     private string $apiEndpoint = 'https://thedigicoders.com/api/blogs?location=digitaldaur';
 
     /**
-     * Generate dynamic sitemap.xml with home, blogs list, and dynamic blog detail URLs.
+     * Generate dynamic sitemap.xml with all agency pages, services, and blog URLs.
      */
     public function index()
     {
-        $baseUrl = url('/');
+        $today = date('Y-m-d');
 
-        // Static Page URLs
         $urls = [
-            [
-                'loc' => $baseUrl,
-                'lastmod' => date('Y-m-d'),
-                'changefreq' => 'daily',
-                'priority' => '1.0',
-            ],
-            [
-                'loc' => route('blogs.index'),
-                'lastmod' => date('Y-m-d'),
-                'changefreq' => 'daily',
-                'priority' => '0.8',
-            ],
-            [
-                'loc' => route('privacy-policy'),
-                'lastmod' => date('Y-m-d'),
-                'changefreq' => 'monthly',
-                'priority' => '0.5',
-            ],
-            [
-                'loc' => route('terms'),
-                'lastmod' => date('Y-m-d'),
-                'changefreq' => 'monthly',
-                'priority' => '0.5',
-            ],
+            ['loc' => route('home'), 'lastmod' => $today, 'changefreq' => 'daily', 'priority' => '1.0'],
+            ['loc' => route('about'), 'lastmod' => $today, 'changefreq' => 'monthly', 'priority' => '0.8'],
+            ['loc' => route('services.index'), 'lastmod' => $today, 'changefreq' => 'weekly', 'priority' => '0.9'],
+            ['loc' => route('portfolio'), 'lastmod' => $today, 'changefreq' => 'monthly', 'priority' => '0.8'],
+            ['loc' => route('case-studies'), 'lastmod' => $today, 'changefreq' => 'monthly', 'priority' => '0.8'],
+            ['loc' => route('pricing'), 'lastmod' => $today, 'changefreq' => 'monthly', 'priority' => '0.8'],
+            ['loc' => route('industries'), 'lastmod' => $today, 'changefreq' => 'monthly', 'priority' => '0.8'],
+            ['loc' => route('contact'), 'lastmod' => $today, 'changefreq' => 'monthly', 'priority' => '0.8'],
+            ['loc' => route('consultation'), 'lastmod' => $today, 'changefreq' => 'monthly', 'priority' => '0.9'],
+            ['loc' => route('blogs.index'), 'lastmod' => $today, 'changefreq' => 'daily', 'priority' => '0.8'],
+            ['loc' => route('privacy-policy'), 'lastmod' => $today, 'changefreq' => 'yearly', 'priority' => '0.4'],
+            ['loc' => route('terms'), 'lastmod' => $today, 'changefreq' => 'yearly', 'priority' => '0.4'],
+            ['loc' => route('disclaimer'), 'lastmod' => $today, 'changefreq' => 'yearly', 'priority' => '0.4'],
         ];
+
+        foreach (AgencyData::services() as $service) {
+            $urls[] = [
+                'loc' => route('services.show', ['slug' => $service['slug']]),
+                'lastmod' => $today,
+                'changefreq' => 'monthly',
+                'priority' => '0.8',
+            ];
+        }
 
         // Fetch Dynamic Blogs from API
         try {
@@ -53,7 +51,7 @@ class SitemapController extends Controller
                     foreach ($blogs as $blog) {
                         $slug = $blog['url'] ?? $blog['id'] ?? null;
                         if ($slug) {
-                            $lastmod = ! empty($blog['date']) ? date('Y-m-d', strtotime($blog['date'])) : date('Y-m-d');
+                            $lastmod = ! empty($blog['date']) ? date('Y-m-d', strtotime($blog['date'])) : $today;
                             $urls[] = [
                                 'loc' => route('blogs.show', ['url' => $slug]),
                                 'lastmod' => $lastmod,

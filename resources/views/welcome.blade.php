@@ -1,10 +1,10 @@
 @extends('layouts.app')
 
-@section('title', 'Digital Daur | Best Digital Marketing Company & Web Development Agency in Lucknow')
-@section('meta_description', 'Digital Daur is Lucknow\'s premier digital marketing agency & IT company. We specialize in high-ROI SEO, custom Laravel web development, mobile apps, and targeted social media ads.')
-@section('meta_keywords', 'Digital Marketing Company in Lucknow, Best SEO Agency Lucknow, Web Development Company Lucknow, Custom Laravel Development, IT Company Lucknow, Social Media Marketing Lucknow')
-@section('og_title', 'Digital Daur | Best Digital Marketing & IT Solutions Company in Lucknow')
-@section('og_description', 'Transform your business growth with Lucknow\'s top digital marketing and web development agency. Get a free audit today!')
+@section('title', 'Digital Daur | Your Digital Growth Partner – Digital Marketing Agency')
+@section('meta_description', 'Digital Daur is Lucknow\'s premier digital marketing agency. We specialize in high-ROI SEO, Local SEO, Google Ads, Social Media Marketing, and conversion-focused website design.')
+@section('meta_keywords', 'Digital Marketing Agency in Lucknow, Best SEO Agency Lucknow, Google Ads Agency, Social Media Marketing Lucknow, Lead Generation, Digital Daur')
+@section('og_title', 'Digital Daur | Your Digital Growth Partner – Digital Marketing Agency')
+@section('og_description', 'Transform your business growth with Digital Daur — SEO, Google Ads, Social Media Marketing, and Lead Generation. Get a free audit today!')
 @section('og_image', url(asset('images/why-choose-us.jpg')))
 
 @section('content')
@@ -74,9 +74,9 @@
 
                 <!-- H1 Heading -->
                 <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold leading-[1.15] text-white tracking-tight">
-                    Stay Ahead<br>
-                    Cutting-<span class="text-[#EC4813]">Technology</span><br>
-                    IT Landscape
+                    Grow Faster With<br>
+                    Result-Driven <span class="text-[#EC4813]">Digital</span><br>
+                    Marketing
                 </h1>
 
                 <!-- Paragraph Description -->
@@ -112,9 +112,9 @@
                             d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
                     </svg>
                 </div>
-                <h3 class="text-lg font-bold text-slate-900 mb-2">Web & App Development</h3>
-                <p class="text-gray-600 text-sm leading-relaxed">High-performance Laravel & React web applications designed
-                    for speed and conversions.</p>
+                <h3 class="text-lg font-bold text-slate-900 mb-2">Conversion Websites</h3>
+                <p class="text-gray-600 text-sm leading-relaxed">Fast, mobile-first business websites and landing pages designed
+                    for SEO and lead generation.</p>
             </div>
 
             <!-- Feature Card 2 -->
@@ -142,9 +142,9 @@
                             d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" />
                     </svg>
                 </div>
-                <h3 class="text-lg font-bold text-slate-900 mb-2">Enterprise IT & Cloud</h3>
-                <p class="text-gray-600 text-sm leading-relaxed">Secure cloud hosting, server management, and 24/7 technical
-                    support for business peace of mind.</p>
+                <h3 class="text-lg font-bold text-slate-900 mb-2">Social Media &amp; Ads</h3>
+                <p class="text-gray-600 text-sm leading-relaxed">Targeted Google Ads, Meta Ads, and social media campaigns built
+                    for qualified leads and ROI.</p>
             </div>
 
             <!-- Feature Card 4 -->
@@ -186,9 +186,9 @@
                     </h2>
 
                     <p class="text-gray-600 text-base leading-relaxed">
-                        Headquartered in Hazratganj, Lucknow, Digital Daur is a full-service IT & Digital Marketing
-                        consultancy. We specialize in transforming businesses into market leaders through intelligent web
-                        development, search engine supremacy, and performance-based marketing.
+                        Headquartered in Lucknow, Digital Daur is a full-service Digital Marketing
+                        agency. We specialize in transforming businesses into market leaders through conversion-focused
+                        websites, search engine supremacy, and performance-based marketing.
                     </p>
 
                     <!-- Checklist -->
@@ -362,10 +362,10 @@
                         <span
                             class="bg-[#EC4813] text-white text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-md mb-2 inline-block">MOST
                             POPULAR</span>
-                        <h3 class="text-xl font-bold text-slate-900 mb-3">Web & Mobile App Development</h3>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3">Website Design &amp; Lead Funnels</h3>
                         <p class="text-gray-600 text-sm leading-relaxed mb-6">
-                            Build scalable, modern web applications and mobile apps using Laravel, React, and Tailwind. Fast
-                            load times, responsive UI/UX, and robust API integrations.
+                            Build fast, mobile-first websites and high-converting landing pages optimized for SEO, Core Web Vitals,
+                            and qualified lead generation.
                         </p>
                     </div>
                     <button onclick="openLeadModal()"
@@ -515,7 +515,7 @@
                     </div>
                     <div
                         class="text-4xl sm:text-5xl font-bold text-slate-900 mb-1 flex items-center justify-center tracking-tight">
-                        <span class="counter-number" data-target="500" data-decimals="0">0</span>
+                        <span class="counter-number" data-target="1200" data-decimals="0">0</span>
                         <span class="text-[#EC4813] ml-0.5">+</span>
                     </div>
                     <span class="text-xs uppercase font-semibold tracking-wider text-slate-500 block">Happy Clients</span>
@@ -536,7 +536,7 @@
                     </div>
                     <div
                         class="text-4xl sm:text-5xl font-bold text-slate-900 mb-1 flex items-center justify-center tracking-tight">
-                        <span class="counter-number" data-target="1200" data-decimals="0">0</span>
+                        <span class="counter-number" data-target="1300" data-decimals="0">0</span>
                         <span class="text-[#EC4813] ml-0.5">+</span>
                     </div>
                     <span class="text-xs uppercase font-semibold tracking-wider text-slate-500 block">Projects
@@ -558,7 +558,7 @@
                     </div>
                     <div
                         class="text-4xl sm:text-5xl font-bold text-slate-900 mb-1 flex items-center justify-center tracking-tight">
-                        <span class="counter-number" data-target="99.8" data-decimals="1">0.0</span>
+                        <span class="counter-number" data-target="100" data-decimals="0">0</span>
                         <span class="text-[#EC4813] ml-0.5">%</span>
                     </div>
                     <span class="text-xs uppercase font-semibold tracking-wider text-slate-500 block">Satisfaction
@@ -580,17 +580,17 @@
                     </div>
                     <div
                         class="text-4xl sm:text-5xl font-bold text-slate-900 mb-1 flex items-center justify-center tracking-tight">
-                        <span class="counter-number" data-target="25" data-decimals="0">0</span>
+                        <span class="counter-number" data-target="8" data-decimals="0">0</span>
                         <span class="text-[#EC4813] ml-0.5">+</span>
                     </div>
-                    <span class="text-xs uppercase font-semibold tracking-wider text-slate-500 block">Industry Awards</span>
+                    <span class="text-xs uppercase font-semibold tracking-wider text-slate-500 block">Years Experience</span>
                 </div>
 
             </div>
         </div>
     </section>
 
-    <!-- 9. PRICING PLANS SECTION -->
+    {{-- <!-- 9. PRICING PLANS SECTION -->
     <section id="pricing" class="py-24 bg-[#FAF6ED] relative">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <!-- Section Header -->
@@ -673,7 +673,7 @@
                             <svg class="w-4 h-4 text-[#EC4813]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7" />
                             </svg>
-                            <span class="font-semibold">Custom Laravel / React Web App</span>
+                            <span class="font-semibold">Conversion-Focused Website &amp; Landing Pages</span>
                         </li>
                         <li class="flex items-center gap-2.5">
                             <svg class="w-4 h-4 text-[#EC4813]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -747,6 +747,110 @@
                 </div>
             </div>
         </div>
+    </section> --}}
+
+    <!-- 9B. DIGITAL MARKETING PRODUCTS SECTION (6 Responsive Image Cards) -->
+    <section id="products" class="py-24 bg-[#FAF6ED] relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header -->
+            <div class="text-center max-w-2xl mx-auto space-y-3 mb-14">
+                <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-orange-100/80 text-[#EC4813] text-xs font-bold uppercase tracking-wider">
+                    <i class="bi bi-grid-fill"></i>
+                    <span>Our Digital Marketing Products</span>
+                </div>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 leading-tight">
+                    Result-Driven <span class="text-[#EC4813]">Marketing Solutions</span>
+                </h2>
+                <p class="text-gray-600 text-sm sm:text-base">
+                    Choose the right digital marketing package for your business and get an instant quote on WhatsApp or call.
+                </p>
+            </div>
+
+            <!-- 6-Card Responsive Grid -->
+            @php
+                $dmProducts = [
+                    [
+                        'title' => 'SEO Growth Suite',
+                        'tag' => 'Organic Traffic',
+                        'img' => 'images/project-1.jpg',
+                        'desc' => 'Complete technical SEO, on-page optimization, keyword strategy, and monthly ranking reports to grow organic visibility.',
+                    ],
+                    [
+                        'title' => 'Google Ads Lead Engine',
+                        'tag' => 'PPC & Search Ads',
+                        'img' => 'images/project-2.jpg',
+                        'desc' => 'High-intent Google Search & Display campaigns engineered to capture qualified leads and maximize your ad spend ROI.',
+                    ],
+                    [
+                        'title' => 'Social Media & Reels Kit',
+                        'tag' => 'Brand & Engagement',
+                        'img' => 'images/project-3.jpg',
+                        'desc' => 'Consistent Instagram, Facebook & LinkedIn content calendars, custom creatives, and engaging short-form Reels.',
+                    ],
+                    [
+                        'title' => 'Local SEO & GBP Booster',
+                        'tag' => 'Google Maps',
+                        'img' => 'images/project-4.jpg',
+                        'desc' => 'Google Business Profile optimization, local citations, and map-pack visibility to drive nearby calls and visits.',
+                    ],
+                    [
+                        'title' => 'Meta Ads Conversion Pack',
+                        'tag' => 'Facebook & Instagram',
+                        'img' => 'images/project-5.jpg',
+                        'desc' => 'Full-funnel Facebook & Instagram ad campaigns with scroll-stopping creatives, Pixel tracking, and retargeting.',
+                    ],
+                    [
+                        'title' => 'E-commerce Marketing Suite',
+                        'tag' => 'Online Store Scale',
+                        'img' => 'images/project-6.jpg',
+                        'desc' => 'Google Shopping, Meta dynamic catalog ads, product SEO, and email/WhatsApp retention flows for online stores.',
+                    ],
+                ];
+            @endphp
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                @foreach($dmProducts as $product)
+                    <div class="bg-white rounded-2xl overflow-hidden border border-gray-200/80 shadow-md hover:shadow-xl hover:border-[#EC4813]/40 transition duration-300 flex flex-col justify-between group">
+                        <div>
+                            <!-- Product Image -->
+                            <div class="relative aspect-[16/10] overflow-hidden bg-slate-100">
+                                <img src="{{ asset($product['img']) }}" alt="{{ $product['title'] }}"
+                                    class="w-full h-full object-cover group-hover:scale-105 transition duration-500" loading="lazy">
+                                <span class="absolute top-3 left-3 bg-slate-900/85 backdrop-blur-sm text-white text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-md">
+                                    {{ $product['tag'] }}
+                                </span>
+                            </div>
+
+                            <!-- Card Body -->
+                            <div class="p-6 space-y-2.5">
+                                <h3 class="text-xl font-extrabold text-slate-900 group-hover:text-[#EC4813] transition">
+                                    {{ $product['title'] }}
+                                </h3>
+                                <p class="text-gray-600 text-sm leading-relaxed">
+                                    {{ $product['desc'] }}
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Card Footer: Get Quote + Phone 9198483820 -->
+                        <div class="px-6 pb-6 pt-3 border-t border-gray-100 flex items-center justify-between gap-3">
+                            <a href="https://wa.me/919198483820?text={{ urlencode('Hello Digital Daur, I want a quote for ' . $product['title']) }}"
+                                target="_blank" rel="noopener noreferrer"
+                                class="flex-1 inline-flex items-center justify-center gap-2 bg-[#EC4813] hover:bg-[#d13b0b] text-white font-bold text-xs sm:text-sm py-3 px-4 rounded-xl transition shadow-sm">
+                                <i class="bi bi-whatsapp"></i>
+                                <span>Get Quote</span>
+                            </a>
+                            <a href="tel:+919198483820"
+                                class="inline-flex items-center justify-center gap-1.5 bg-slate-100 hover:bg-slate-900 text-slate-800 hover:text-white font-bold text-xs py-3 px-3.5 rounded-xl transition"
+                                title="Call +91 91984 83820">
+                                <i class="bi bi-telephone-fill text-[#EC4813]"></i>
+                                <span>9198483820</span>
+                            </a>
+                        </div>
+                    </div>
+                @endforeach
+            </div>
+        </div>
     </section>
 
     <!-- 10. DARK TECH BANNER ("Stay Ahead With Cutting-Edge Technology" - 100% Reference Design Match) -->
@@ -784,7 +888,7 @@
                     <!-- Main H2 Heading -->
                     <h2 class="text-3xl sm:text-4xl lg:text-5xl font-black text-white leading-tight">
                         Stay Ahead With<br>
-                        Cutting-Edge <span class="text-[#EC4813]">Technology</span>
+                        Data-Driven <span class="text-[#EC4813]">Marketing</span>
                     </h2>
 
                     <!-- Stacked Feature Cards Container with Connecting Dotted Arc -->
@@ -853,7 +957,7 @@
 
                     <!-- Background Photo of Developer with Orange Diagonal Separator Line -->
                     <div class="absolute inset-0 rounded-3xl overflow-hidden border border-slate-800">
-                        <img src="{{ asset('images/about-typing.jpg') }}" alt="IT Specialist working late on tech solutions"
+                        <img src="{{ asset('images/about-typing.jpg') }}" alt="Digital Marketing Strategist analyzing campaign performance"
                             class="w-full h-full object-cover filter brightness-[0.45]">
 
                         <!-- Orange Diagonal Divider Overlay Stroke -->
@@ -878,7 +982,7 @@
         </div>
     </section>
 
-    <!-- 11. OUR FEATURED PROJECTS SECTION (Sleek Minimal 6-Card Grid) -->
+    {{-- <!-- 11. OUR FEATURED PROJECTS SECTION (Sleek Minimal 6-Card Grid) -->
     <section id="projects" class="py-24 bg-[#FAF6ED] relative overflow-hidden">
         <!-- Subtle Pattern Overlay -->
         <div
@@ -1105,7 +1209,7 @@
 
             </div>
         </div>
-    </section>
+    </section> --}}
 
     <!-- 12. LATEST BLOG & NEWS SECTION -->
     <section id="blogs" class="py-24 bg-[#FAF6ED] relative">
@@ -1125,7 +1229,7 @@
                     Unleash The Power Of <span class="text-[#EC4813]">Digital Insights</span>
                 </h2>
                 <p class="text-gray-500 text-sm">Stay updated with the latest digital marketing trends, SEO strategies, and
-                    web technologies.</p>
+                    growth insights.</p>
             </div>
 
             <!-- Blog Grid (Dynamic from API - 16:9 Aspect Ratio) -->
@@ -1149,7 +1253,7 @@
                                         {{ date('d M, Y', strtotime($blog['date'] ?? 'now')) }}</span>
                                     <span>•</span>
                                     <span><i class="bi bi-person-fill me-1 text-[#EC4813]"></i>
-                                        {{ $blog['author_name'] ?? 'Tech Expert' }}</span>
+                                        {{ $blog['author_name'] ?? 'Marketing Strategist' }}</span>
                                 </div>
 
                                 <h3
@@ -1180,7 +1284,7 @@
                     <div class="col-span-full text-center py-16 bg-white rounded-3xl border border-gray-200 shadow-sm space-y-3">
                         <i class="bi bi-newspaper text-4xl text-gray-300"></i>
                         <h4 class="text-xl font-bold text-slate-800">No Articles Available Right Now</h4>
-                        <p class="text-gray-500 text-xs">Please check back soon for our latest tech guides.</p>
+                        <p class="text-gray-500 text-xs">Please check back soon for our latest digital marketing guides.</p>
                     </div>
                 @endforelse
             </div>

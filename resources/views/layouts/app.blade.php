@@ -6,9 +6,9 @@
     <meta name="csrf-token" content="{{ csrf_token() }}">
 
     <!-- Primary SEO Meta Tags -->
-    <title>@yield('title', 'Digital Daur | Best Digital Marketing & IT Solutions Company in Lucknow')</title>
-    <meta name="description" content="@yield('meta_description', 'Digital Daur is Lucknow\'s premier digital marketing & web development agency. We deliver high-ROI SEO, custom Laravel web development, social media ads, and IT solutions.')">
-    <meta name="keywords" content="@yield('meta_keywords', 'Digital Marketing Company in Lucknow, SEO Services Lucknow, Web Development Agency Lucknow, IT Company Lucknow, Digital Daur, Website Development, Social Media Ads, Laravel Development Lucknow')">
+    <title>@yield('title', 'Digital Daur | Your Digital Growth Partner – Digital Marketing Agency')</title>
+    <meta name="description" content="@yield('meta_description', 'Digital Daur is Lucknow\'s premier digital marketing agency. We deliver high-ROI SEO, Local SEO, Google Ads, Social Media Marketing, and lead generation.')">
+    <meta name="keywords" content="@yield('meta_keywords', 'Digital Marketing Agency in Lucknow, SEO Services Lucknow, Google Ads Agency, Social Media Marketing, Lead Generation, Digital Daur')">
     <meta name="author" content="Digital Daur">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <link rel="canonical" href="@yield('canonical', url()->current())">
@@ -30,19 +30,19 @@
     <meta property="og:site_name" content="Digital Daur">
     <meta property="og:type" content="@yield('og_type', 'website')">
     <meta property="og:url" content="{{ url()->current() }}">
-    <meta property="og:title" content="@yield('og_title', 'Digital Daur | Digital Marketing & IT Solutions Company in Lucknow')">
-    <meta property="og:description" content="@yield('og_description', 'Transform your business with Lucknow\'s top digital marketing, SEO, and web development agency. Get a free consultation today!')">
+    <meta property="og:title" content="@yield('og_title', 'Digital Daur | Your Digital Growth Partner – Digital Marketing Agency')">
+    <meta property="og:description" content="@yield('og_description', 'Transform your business with Digital Daur — SEO, Google Ads, Social Media Marketing, and Lead Generation. Get a free consultation today!')">
     <meta property="og:image" content="@yield('og_image', url(asset('images/why-choose-us.jpg')))">
     <meta property="og:image:secure_url" content="@yield('og_image', url(asset('images/why-choose-us.jpg')))">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Digital Daur - Digital Marketing & IT Solutions Lucknow">
+    <meta property="og:image:alt" content="Digital Daur - Your Digital Growth Partner">
     <meta property="og:locale" content="en_IN">
 
     <!-- Twitter Card Link Sharing -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="@yield('og_title', 'Digital Daur | Digital Marketing & IT Solutions Company in Lucknow')">
-    <meta name="twitter:description" content="@yield('og_description', 'Transform your business with Lucknow\'s top digital marketing, SEO, and web development agency.')">
+    <meta name="twitter:title" content="@yield('og_title', 'Digital Daur | Your Digital Growth Partner – Digital Marketing Agency')">
+    <meta name="twitter:description" content="@yield('og_description', 'Transform your business with Digital Daur — SEO, Google Ads, Social Media Marketing, and Lead Generation.')">
     <meta name="twitter:image" content="@yield('og_image', url(asset('images/why-choose-us.jpg')))">
 
     <!-- Google Fonts & Icons -->
@@ -62,15 +62,14 @@
           "url": "{{ url('/') }}",
           "logo": "{{ url(asset('images/logo.png')) }}",
           "image": "{{ url(asset('images/why-choose-us.jpg')) }}",
-          "description": "Lucknow's premier digital marketing & custom web development agency specializing in SEO, Laravel development, app development, and IT solutions.",
+          "description": "Digital Daur is a full-service digital marketing agency specializing in SEO, Local SEO, Google Ads, Social Media Marketing, Content Marketing, and Lead Generation.",
           "telephone": "+91 91984 83820",
           "email": "info@digitaldaur.com",
           "address": {
             "@@type": "PostalAddress",
-            "streetAddress": "Hazratganj Main Market",
+            "streetAddress": "Lucknow",
             "addressLocality": "Lucknow",
             "addressRegion": "UP",
-            "postalCode": "226001",
             "addressCountry": "IN"
           },
           "geo": {
@@ -89,7 +88,7 @@
           "@@id": "{{ url('/') }}#website",
           "url": "{{ url('/') }}",
           "name": "Digital Daur",
-          "description": "Best Digital Marketing & IT Solutions Company in Lucknow",
+          "description": "Your Digital Growth Partner – Digital Marketing Agency",
           "publisher": {
             "@@id": "{{ url('/') }}#organization"
           }
